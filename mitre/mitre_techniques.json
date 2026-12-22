@@ -1,0 +1,108 @@
+
+[
+  {
+    "technique_id": "T1566",
+    "technique_name": "Phishing",
+    "tactic": "Initial Access",
+    "keywords": ["phishing", "spearphishing", "malicious email", "email attachment", "email link"],
+    "description": "Adversaries may send phishing messages to gain access to victim systems."
+  },
+  {
+    "technique_id": "T1059",
+    "technique_name": "Command and Scripting Interpreter",
+    "tactic": "Execution",
+    "keywords": ["powershell", "command prompt", "cmd.exe", "shell command", "script execution", "bash script"],
+    "description": "Adversaries may execute commands or scripts using command interpreters."
+  },
+  {
+    "technique_id": "T1053",
+    "technique_name": "Scheduled Task/Job",
+    "tactic": "Execution",
+    "keywords": ["scheduled task", "cron job", "task scheduler", "schtasks"],
+    "description": "Adversaries may schedule tasks or jobs to execute malicious code."
+  },
+  {
+    "technique_id": "T1547",
+    "technique_name": "Boot or Logon Autostart Execution",
+    "tactic": "Persistence",
+    "keywords": ["registry run key", "startup folder", "boot persistence", "autostart", "logon startup"],
+    "description": "Adversaries may configure programs to execute automatically during startup or logon."
+  },
+  {
+    "technique_id": "T1055",
+    "technique_name": "Process Injection",
+    "tactic": "Defense Evasion",
+    "keywords": ["process injection", "dll injection", "code injection into process", "remote thread injection"],
+    "description": "Adversaries may inject code into processes to evade defenses or execute malicious code."
+  },
+  {
+    "technique_id": "T1003",
+    "technique_name": "OS Credential Dumping",
+    "tactic": "Credential Access",
+    "keywords": ["credential dumping", "password dumping", "lsass", "sam database", "mimikatz", "password hashes"],
+    "description": "Adversaries may attempt to obtain account credentials from operating systems."
+  },
+  {
+    "technique_id": "T1021",
+    "technique_name": "Remote Services",
+    "tactic": "Lateral Movement",
+    "keywords": ["remote desktop", "rdp", "smb", "psexec", "remote services", "remote login"],
+    "description": "Adversaries may use remote services to move between systems."
+  },
+  {
+    "technique_id": "T1071",
+    "technique_name": "Application Layer Protocol",
+    "tactic": "Command and Control",
+    "keywords": ["http communication", "https communication", "dns tunneling", "application layer protocol", "command and control traffic"],
+    "description": "Adversaries may communicate with compromised systems using application layer protocols."
+  },
+  {
+    "technique_id": "T1105",
+    "technique_name": "Ingress Tool Transfer",
+    "tactic": "Command and Control",
+    "keywords": ["download malicious payload", "payload transfer", "download malware", "transfer tool", "download executable"],
+    "description": "Adversaries may transfer tools or files into a compromised environment."
+  },
+  {
+    "technique_id": "T1041",
+    "technique_name": "Exfiltration Over C2 Channel",
+    "tactic": "Exfiltration",
+    "keywords": ["exfiltration over c2", "data theft over command and control", "stolen data transmitted", "data sent to attacker server"],
+    "description": "Adversaries may steal data by sending it over an existing command and control channel."
+  },
+  {
+    "technique_id": "T1486",
+    "technique_name": "Data Encrypted for Impact",
+    "tactic": "Impact",
+    "keywords": ["ransomware", "file encryption", "encrypted files", "encrypt victim data", "data encrypted", "ransom note"],
+    "description": "Adversaries may encrypt data on target systems to interrupt availability."
+  },
+  {
+    "technique_id": "T1490",
+    "technique_name": "Inhibit System Recovery",
+    "tactic": "Impact",
+    "keywords": ["delete shadow copies", "vssadmin delete", "disable backups", "delete backups", "recovery disabled", "remove recovery options"],
+    "description": "Adversaries may impair recovery capabilities to prevent restoration of affected systems."
+  },
+  {
+    "technique_id": "T1489",
+    "technique_name": "Service Stop",
+    "tactic": "Impact",
+    "keywords": ["stop security service", "disable antivirus service", "stop database service", "terminate services"],
+    "description": "Adversaries may stop services to disrupt availability or facilitate other malicious activity."
+  },
+  {
+    "technique_id": "T1082",
+    "technique_name": "System Information Discovery",
+    "tactic": "Discovery",
+    "keywords": ["system information", "hostname discovery", "operating system discovery", "system configuration"],
+    "description": "Adversaries may gather information about the operating system and hardware."
+  },
+  {
+    "technique_id": "T1083",
+    "technique_name": "File and Directory Discovery",
+    "tactic": "Discovery",
+    "keywords": ["directory enumeration", "file discovery", "list files", "search directories", "enumerate files"],
+    "description": "Adversaries may enumerate files and directories on a compromised system."
+  }
+]

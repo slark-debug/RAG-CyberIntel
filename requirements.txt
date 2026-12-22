@@ -1,0 +1,18 @@
+# RAG-CyberIntel dependencies
+# Recommended: Python 3.12 on Windows 10/11
+pymupdf
+tiktoken
+ollama>=0.4.0
+python-dotenv
+pydantic
+streamlit
+chromadb>=1.0.0
+rank-bm25>=0.2.2
+stix2
+pandas
+plotly
+fastapi
+uvicorn
+python-multipart
+reportlab
+tqdm>=4.66.0

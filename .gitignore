@@ -1,0 +1,10 @@
+.venv/
+**/__pycache__/
+*.py[cod]
+.env
+.streamlit/secrets.toml
+*.log
+data/
+outputs/
+frontend/node_modules/
+N Vanitha.txt
